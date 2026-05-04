@@ -1,0 +1,115 @@
+---
+// Componente de Stack Tecnológico con fondo de código infinito
+const techNames = ["React", "Node.js", "Python", "AWS", "Docker", "Next.js", "Astro", "TypeScript", "PostgreSQL", "Kubernetes"];
+const doubleTech = [...techNames, ...techNames];
+---
+
+<section class="relative py-24 bg-white border-b border-zinc-100 overflow-hidden flex flex-col justify-center min-h-[300px]">
+    
+    <div id="terminal-bg" class="absolute inset-0 pointer-events-none z-0 opacity-25 overflow-hidden flex justify-center items-center">
+        <div id="code-container" class="flex flex-col items-start min-w-[320px] md:min-w-[700px] px-8">
+            </div>
+    </div>
+
+    <div class="relative z-10 text-center">
+        <div class="container mx-auto px-6 mb-16">
+            <p class="text-4xl font-bold text-zinc-400 tracking-widest uppercase">Stack Tecnológico</p>
+        </div>
+        
+        <div class="w-full relative overflow-hidden flex whitespace-nowrap loop-container text-zinc-300">
+            <div class="tech-loop flex gap-12 md:gap-24 items-center px-6" style="width: max-content;">
+                {doubleTech.map((tech) => (
+                    <h3 class="text-5xl md:text-7xl font-black tracking-tighter hover:text-[#004d60] transition-colors duration-300 select-none">
+                        {tech}
+                    </h3>
+                ))}
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    import { gsap } from "gsap";
+    import { TextPlugin } from "gsap/TextPlugin";
+
+    gsap.registerPlugin(TextPlugin);
+
+    // 1. Animación del carrusel de nombres (Marquee)
+    gsap.to(".tech-loop", {
+        xPercent: -50,
+        repeat: -1,
+        duration: 25,
+        ease: "none"
+    });
+
+    // 2. Lógica de "Escritura de Código" constante
+    const codeContainer = document.getElementById("code-container");
+    
+    // Fragmentos de código extra largos para ocupar el ancho
+    const longLines = [
+        "export const getStaticProps = async ({ params }) => { const data = await fetch(`https://api.v1/posts/${params.id}`); return { props: { data } }; }",
+        "const authMiddleware = (req, res, next) => { const token = req.headers['authorization']; if (!token) return res.status(401).send('Unauthorized'); next(); }",
+        "docker build -t app-production-v2 . && docker run -p 8080:80 --name web-cluster --restart always -d app-production-v2",
+        "import { createClient } from '@supabase/supabase-js'; const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SERVICE_ROLE_KEY);",
+        "def process_user_data(payload): return { 'uuid': payload.get('id'), 'active': True if payload.get('status') == 'active' else False, 'role': 'admin' }",
+        "abstract class BaseService<T> extends EventEmitter { protected db: Database; constructor() { super(); this.db = new Database({ timeout: 5000 }); } }",
+        "UPDATE transactions SET status = 'completed', processed_at = NOW() WHERE user_id IN (SELECT id FROM users WHERE subscription = 'premium') RETURNING id;",
+        "git remote add origin https://github.com/stack/core.git && git fetch --all && git reset --hard origin/main && npm install --frozen-lockfile",
+        "const pipeline = [ { $match: { status: 'active' } }, { $group: { _id: '$category', avgPrice: { $avg: '$amount' }, total: { $sum: 1 } } }, { $sort: { total: -1 } } ];",
+        "apiVersion: apps/v1 | kind: Deployment | metadata: { name: api-v1 } | spec: { replicas: 3, strategy: { type: RollingUpdate }, template: { spec: { containers: [...] } } }"
+    ];
+
+    function createLine() {
+        const lineElement = document.createElement("div");
+        // text-left asegura que el texto empiece a la izquierda del bloque centrado
+        lineElement.className = "font-mono text-[10px] md:text-[12px] text-zinc-500 mb-1 w-full text-left whitespace-nowrap overflow-hidden";
+        codeContainer.appendChild(lineElement);
+
+        // Elegir línea aleatoria
+        const content = longLines[Math.floor(Math.random() * longLines.length)];
+
+        // Animación de escritura fluida
+        gsap.to(lineElement, {
+            duration: content.length * 0.005, // Velocidad equilibrada por caracteres
+            text: content,
+            ease: "none",
+            onComplete: () => {
+                // Lanza la siguiente línea con un intervalo pequeño
+                setTimeout(createLine, Math.random() * 300 + 100);
+            }
+        });
+
+        // Limpiar el DOM para mantener el rendimiento
+        if (codeContainer.childNodes.length > 25) {
+            const oldestLine = codeContainer.firstChild;
+            gsap.to(oldestLine, {
+                duration: 0.5,
+                opacity: 0,
+                onComplete: () => {
+                    if (codeContainer.contains(oldestLine)) codeContainer.removeChild(oldestLine);
+                }
+            });
+        }
+    }
+
+    // Arrancar la animación
+    createLine();
+</script>
+
+<style>
+    /* Máscara de desvanecimiento para un look profesional */
+    #terminal-bg {
+        mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent),
+                    linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        -webkit-mask-image: linear-gradient(to bottom, transparent, black 15%, black 85%, transparent),
+                            linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        mask-composite: intersect;
+        -webkit-mask-composite: source-in;
+    }
+
+    /* Fuente monoespaciada limpia */
+    #code-container div {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+        letter-spacing: -0.01em;
+    }
+</style>

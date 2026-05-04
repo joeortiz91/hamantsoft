@@ -1,0 +1,151 @@
+---
+const clients = [
+  { name: "Arispharma", image: "/img/clientes/ARISPHARMA_LOGO.jpg" },
+  { name: "Energisolar", image: "/img/clientes/Energisolar_logo.png" },
+  { name: "Kemupharma", image: "/img/clientes/KEMUPHARMA_LOGO.png" },
+  { name: "Client", image: "/img/clientes/Logo-Vertical_Fondo-Blanco-1024x1024.png" },
+  { name: "Retail IQ", image: "/img/clientes/Retail IQ (2).png" }
+];
+
+const testimonials = [
+  {
+    name: "Alejandro Ruiz",
+    role: "CTO, Arispharma",
+    image: "https://ui-avatars.com/api/?name=Alejandro+Ruiz&background=0D47A1&color=fff&size=150",
+    text: "Hamantsoft superó todas nuestras expectativas. La arquitectura que diseñaron no solo resolvió nuestros cuellos de botella actuales, sino que nos preparó para escalar durante los próximos 5 años sin problemas. Su nivel de ingeniería es excepcional."
+  },
+  {
+    name: "Carolina Mendoza",
+    role: "Directora de Innovación, Energisolar",
+    image: "https://ui-avatars.com/api/?name=Carolina+Mendoza&background=1565C0&color=fff&size=150",
+    text: "El equipo de Hamantsoft se integró a nuestra dinámica desde el día uno. Su enfoque en código limpio y entregas ágiles transformó por completo nuestra plataforma de pagos. Son el aliado tecnológico que cualquier empresa soñaría tener."
+  },
+  {
+    name: "Felipe Jaramillo",
+    role: "CEO, Retail IQ",
+    image: "https://ui-avatars.com/api/?name=Felipe+Jaramillo&background=1976D2&color=fff&size=150",
+    text: "Lo que más destaco de Hamantsoft es su transparencia y compromiso. No solo escriben código, entienden el negocio. Gracias a su desarrollo a la medida logramos reducir nuestros costos operativos en un 40% en seis meses."
+  }
+];
+---
+
+<section id="clientes" class="py-32 bg-zinc-50 relative overflow-hidden">
+  
+  <!-- Deco Background -->
+  <div class="absolute inset-0 pointer-events-none opacity-40">
+    <div class="absolute -top-40 -right-40 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl"></div>
+    <div class="absolute top-40 -left-40 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl"></div>
+  </div>
+
+  <div class="container mx-auto px-6 lg:px-12 relative z-10">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl md:text-6xl font-black tracking-tighter text-zinc-950 mb-4 testimonial-title opacity-0 translate-y-10">
+        Compañías que confían en <span class="text-blue-700">nosotros</span>
+      </h2>
+      <p class="text-xl text-zinc-500 font-medium max-w-2xl mx-auto testimonial-subtitle opacity-0 translate-y-10">
+        Impulsamos la visión tecnológica de líderes de la industria.
+      </p>
+    </div>
+
+    <!-- Infinite Logos Marquee -->
+    <div class="relative w-full overflow-hidden flex items-center mb-28 group mask-edges">
+      <div class="animate-marquee flex whitespace-nowrap items-center space-x-16 group-hover:pause">
+        {/* Render logos twice for seamless loop */}
+        {[...clients, ...clients, ...clients].map((client) => (
+          <div class="flex items-center justify-center gap-3 transition-all duration-300 cursor-pointer grayscale hover:grayscale-0 opacity-60 hover:opacity-100 hover:scale-105 min-w-[200px]">
+            <img src={client.image} alt={client.name} class="h-14 md:h-16 w-auto object-contain" />
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="mt-16 relative">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+        {testimonials.map((testimonial, index) => (
+          <div class="testimonial-card opacity-0 translate-y-16 bg-white p-10 rounded-[2rem] border border-zinc-100 shadow-xl shadow-zinc-200/50 hover:-translate-y-2 transition-transform duration-300 relative group">
+            
+            <!-- Quote Icon Deco -->
+            <div class="absolute -top-6 -right-2 text-blue-100 opacity-50 group-hover:text-blue-200 transition-colors duration-300">
+               <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
+               </svg>
+            </div>
+
+            <div class="relative z-10 flex flex-col h-full">
+              <div class="flex items-center gap-2 text-yellow-400 mb-6">
+                 {[1,2,3,4,5].map(() => (
+                   <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                 ))}
+              </div>
+              
+              <p class="text-lg text-zinc-700 leading-relaxed mb-10 font-medium italic">
+                "{testimonial.text}"
+              </p>
+              
+              <div class="mt-auto flex items-center gap-4 border-t border-zinc-100 pt-6">
+                <img src={testimonial.image} alt={testimonial.name} class="w-14 h-14 rounded-full object-cover border-2 border-white shadow-md group-hover:border-blue-200 transition-colors" />
+                <div>
+                  <h4 class="font-bold text-zinc-950 text-lg">{testimonial.name}</h4>
+                  <p class="text-sm font-semibold text-blue-600">{testimonial.role}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+  .pause {
+    animation-play-state: paused;
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-33.3333%); } /* Translates exactly one third since we tripled the array */
+  }
+  
+  /* Gradiente para que los logos desaparezcan en los bordes */
+  .mask-edges {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+</style>
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Animación de Entrada para los Textos del Título
+  gsap.to(".testimonial-title, .testimonial-subtitle", {
+    scrollTrigger: {
+      trigger: "#clientes",
+      start: "top 75%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 1,
+    stagger: 0.2,
+    ease: "power3.out"
+  });
+
+  // Animación tipo cascada/spring para las tarjetas de testimonios
+  gsap.to(".testimonial-card", {
+    scrollTrigger: {
+      trigger: ".testimonial-card",
+      start: "top 85%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 1.2,
+    stagger: 0.2,
+    ease: "elastic.out(1, 0.7)"
+  });
+</script>

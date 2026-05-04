@@ -1,0 +1,260 @@
+---
+---
+
+<div id="code-modal-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-md z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500 ease-out">
+  
+  <div id="code-modal-window" class="w-full max-w-4xl bg-[#1e1e1e] rounded-xl shadow-2xl overflow-hidden transform scale-95 opacity-0 transition-all duration-500 ease-out flex flex-col font-mono text-sm sm:text-base border border-gray-700/50 relative">
+    
+    <!-- Window Header -->
+    <div class="flex items-center justify-between px-4 py-2 bg-[#2d2d2d] border-b border-black/50 select-none">
+      <div class="flex gap-2">
+        <button id="close-modal-btn" class="w-3 h-3 rounded-full bg-[#ff5f56] hover:bg-[#ff5f56]/80 transition-colors cursor-pointer focus:outline-none"></button>
+        <div class="w-3 h-3 rounded-full bg-[#ffbd2e]"></div>
+        <div class="w-3 h-3 rounded-full bg-[#27c93f]"></div>
+      </div>
+      <div class="flex-1 text-center text-gray-400 text-xs tracking-wide">
+        hamantsoft-project.json - VS Code
+      </div>
+      <div class="w-12"></div> <!-- Spacer to center the title -->
+    </div>
+    
+    <!-- Window Body -->
+    <div class="flex flex-1 min-h-[450px]">
+      
+      <!-- Activity Bar & Sidebar -->
+      <div class="w-12 bg-[#333333] flex flex-col items-center py-4 gap-6 border-r border-black/50">
+        <svg class="w-6 h-6 text-gray-400 hover:text-white cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+        <svg class="w-6 h-6 text-gray-400 hover:text-white cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        <svg class="w-6 h-6 text-gray-400 hover:text-white cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+      </div>
+      <div class="w-48 bg-[#252526] border-r border-black/50 flex-shrink-0 hidden sm:block p-2">
+        <div class="text-gray-400 text-[10px] font-bold mb-2 uppercase tracking-wider pl-2">Explorer</div>
+        <div class="text-gray-300 text-sm flex items-center gap-2 cursor-pointer bg-[#37373d] px-2 py-1 rounded">
+          <svg class="w-4 h-4 text-[#cbcb41]" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4h8l2 2h6v14H4V4z"></path></svg>
+          <span class="truncate">project.json</span>
+        </div>
+      </div>
+      
+      <!-- Editor -->
+      <div class="flex-1 bg-[#1e1e1e] p-4 sm:p-6 text-gray-300 overflow-y-auto relative font-mono">
+        
+        <!-- Line Numbers -->
+        <div class="absolute left-0 top-0 bottom-0 w-10 sm:w-12 bg-[#1e1e1e] border-r border-gray-800/50 text-right pr-3 pt-6 text-gray-600 select-none flex flex-col text-sm leading-8 opacity-70">
+           <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
+        </div>
+        
+        <form id="vscode-form" class="pl-8 sm:pl-12 leading-8">
+          <div class="text-[#ffd700]">{</div>
+          
+          <div class="pl-4 sm:pl-8">
+            <span class="text-[#9cdcfe]">"project_request"</span><span class="text-[#d4d4d4] mr-2">:</span><span class="text-[#da70d6]">{</span>
+            
+            <div class="pl-4 sm:pl-8 group">
+              <label class="flex flex-wrap items-center">
+                <span class="text-[#9cdcfe]">"client_name"</span><span class="text-[#d4d4d4] mr-2">:</span>
+                <span class="text-[#ce9178]">"</span>
+                <input type="text" required placeholder="Ingresa tu nombre" class="bg-transparent text-[#ce9178] outline-none border-b border-transparent focus:border-[#007acc] w-48 placeholder:text-[#ce9178]/30 transition-colors" />
+                <span class="text-[#ce9178]">"</span><span class="text-[#d4d4d4]">,</span>
+              </label>
+            </div>
+            
+            <div class="pl-4 sm:pl-8 group">
+              <label class="flex flex-wrap items-center">
+                <span class="text-[#9cdcfe]">"email_address"</span><span class="text-[#d4d4d4] mr-2">:</span>
+                <span class="text-[#ce9178]">"</span>
+                <input type="email" required placeholder="tu@email.com" class="bg-transparent text-[#ce9178] outline-none border-b border-transparent focus:border-[#007acc] w-48 placeholder:text-[#ce9178]/30 transition-colors" />
+                <span class="text-[#ce9178]">"</span><span class="text-[#d4d4d4]">,</span>
+              </label>
+            </div>
+
+            <div class="pl-4 sm:pl-8 group">
+              <label class="flex flex-wrap items-center">
+                <span class="text-[#9cdcfe]">"company_name"</span><span class="text-[#d4d4d4] mr-2">:</span>
+                <span class="text-[#ce9178]">"</span>
+                <input type="text" placeholder="Tu empresa (opcional)" class="bg-transparent text-[#ce9178] outline-none border-b border-transparent focus:border-[#007acc] w-56 placeholder:text-[#ce9178]/30 transition-colors" />
+                <span class="text-[#ce9178]">"</span><span class="text-[#d4d4d4]">,</span>
+              </label>
+            </div>
+            
+            <div class="pl-4 sm:pl-8 group">
+              <div class="flex items-start">
+                <span class="text-[#9cdcfe]">"requirements"</span><span class="text-[#d4d4d4] mr-2">:</span>
+                <span class="text-[#ce9178] pt-1">"</span>
+                <textarea required rows="1" placeholder="Describe la magia que quieres construir..." class="bg-transparent text-[#ce9178] outline-none border-b border-transparent focus:border-[#007acc] flex-1 resize-none placeholder:text-[#ce9178]/30 pt-[4px] min-h-[32px] overflow-hidden leading-relaxed" oninput="this.style.height = '';this.style.height = this.scrollHeight + 'px'"></textarea>
+                <span class="text-[#ce9178] self-end pb-1">"</span>
+              </div>
+            </div>
+            
+            <div class="text-[#da70d6]">}</div>
+          </div>
+          
+          <div class="text-[#ffd700]">}</div>
+          
+          <div class="mt-8 flex items-center relative z-10">
+            <span class="text-[#6a9955] mr-4">// 1. Revisa tu código JSON</span>
+            <span class="text-[#6a9955] mr-4">// 2. Compila la solicitud</span>
+            <button type="submit" id="run-script-btn" class="bg-[#007acc] hover:bg-[#005c99] text-white px-5 py-1.5 rounded text-sm transition-all shadow-lg hover:shadow-[#007acc]/30 flex items-center gap-2 transform hover:scale-105 active:scale-95">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              npm run deploy
+            </button>
+          </div>
+        </form>
+        
+        <!-- Terminal Drawer -->
+        <div id="terminal-output" class="absolute bottom-0 left-0 w-full bg-[#1e1e1e] border-t border-gray-800 p-4 font-mono text-sm transform translate-y-full transition-transform duration-300">
+           <div class="flex items-center gap-4 text-xs mb-3 border-b border-gray-800 pb-2">
+             <span class="text-gray-400 uppercase tracking-widest cursor-pointer hover:text-white">Problems</span>
+             <span class="text-gray-400 uppercase tracking-widest cursor-pointer hover:text-white">Output</span>
+             <span class="text-white uppercase tracking-widest border-b-2 border-[#007acc] pb-2">Terminal</span>
+           </div>
+           <div class="text-[#23d18b] flex items-start gap-2 h-20">
+             <span class="text-[#007acc]">PS C:\Hamantsoft></span> 
+             <div class="flex-1">
+               <span id="terminal-text"></span><span class="animate-pulse w-2 h-4 bg-white inline-block ml-1 align-middle"></span>
+             </div>
+           </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Scrollbar styling for a more native feel */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #1e1e1e; 
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #424242; 
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4f4f4f; 
+  }
+  ::-webkit-scrollbar-corner {
+    background: #1e1e1e;
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const modalOverlay = document.getElementById('code-modal-overlay');
+    const modalWindow = document.getElementById('code-modal-window');
+    const closeBtn = document.getElementById('close-modal-btn');
+    const runBtn = document.getElementById('run-script-btn');
+    const terminal = document.getElementById('terminal-output');
+    const terminalText = document.getElementById('terminal-text');
+    const form = document.getElementById('vscode-form');
+    const textarea = form.querySelector('textarea');
+    
+    // Attach to global window object so external buttons can trigger it
+    window.openCodeModal = () => {
+      modalOverlay.classList.remove('pointer-events-none', 'opacity-0');
+      
+      // Delay to allow overlay fade in before scaling window
+      setTimeout(() => {
+        modalWindow.classList.remove('scale-95', 'opacity-0');
+        modalWindow.classList.add('scale-100', 'opacity-100');
+        
+        // Auto focus the first input beautifully
+        setTimeout(() => {
+          form.querySelector('input').focus();
+        }, 400);
+      }, 50);
+    };
+
+    const closeModal = () => {
+      modalWindow.classList.remove('scale-100', 'opacity-100');
+      modalWindow.classList.add('scale-95', 'opacity-0');
+      
+      setTimeout(() => {
+        modalOverlay.classList.add('pointer-events-none', 'opacity-0');
+        
+        // Reset state
+        terminal.classList.add('translate-y-full');
+        form.reset();
+        textarea.style.height = '';
+        runBtn.innerHTML = `
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          npm run deploy
+        `;
+        runBtn.disabled = false;
+        runBtn.classList.remove('opacity-50', 'cursor-not-allowed', 'bg-[#6a9955]', 'hover:bg-[#6a9955]');
+        runBtn.classList.add('bg-[#007acc]', 'hover:bg-[#005c99]');
+        terminalText.innerHTML = '';
+      }, 300);
+    };
+
+    closeBtn.addEventListener('click', closeModal);
+    modalOverlay.addEventListener('click', (e) => {
+      if (e.target === modalOverlay) closeModal();
+    });
+    
+    // Add escape key listener
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modalOverlay.classList.contains('pointer-events-none')) {
+        closeModal();
+      }
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      // Loading State
+      runBtn.innerHTML = `
+        <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+        Compilando...
+      `;
+      runBtn.disabled = true;
+      runBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      
+      // Simulate network request & compilation
+      setTimeout(() => {
+        // Slide up terminal
+        terminal.classList.remove('translate-y-full');
+        
+        // Success Button state
+        runBtn.innerHTML = `
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+          Deployed
+        `;
+        runBtn.classList.remove('opacity-50', 'cursor-not-allowed', 'bg-[#007acc]', 'hover:bg-[#005c99]');
+        runBtn.classList.add('bg-[#6a9955]', 'hover:bg-[#6a9955]');
+        
+        // Typewriter effect in terminal
+        const lines = [
+          "npm run deploy",
+          "> hamantsoft-project deploy",
+          "...",
+          "...",
+          "BUILD SUCCESSFUL in 1.2s",
+          " ",
+          "✔ Project Request compiled successfully.",
+          "✔ Request pushed to Hamantsoft server.",
+          " ",
+          "Status: 200 OK. Nuestro equipo revisará el código y te contactará pronto."
+        ];
+        
+        let lineIndex = 0;
+        
+        const renderLine = () => {
+          if (lineIndex < lines.length) {
+            terminalText.innerHTML += lines[lineIndex] + '<br/>';
+            lineIndex++;
+            setTimeout(renderLine, Math.random() * 300 + 100);
+          } else {
+            // Close modal automatically after showing success
+            setTimeout(closeModal, 3000);
+          }
+        };
+        
+        renderLine();
+        
+      }, 1500);
+    });
+  });
+</script>

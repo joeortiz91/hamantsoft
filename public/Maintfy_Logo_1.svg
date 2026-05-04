@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 375.83 118.25">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: #006386;
+      }
+
+      .cls-8 {
+        filter: url(#drop-shadow-21);
+      }
+
+      .cls-2 {
+        filter: url(#drop-shadow-14);
+      }
+
+      .cls-9 {
+        filter: url(#drop-shadow-19);
+      }
+
+      .cls-9, .cls-10 {
+        fill: #e94e1b;
+      }
+
+      .cls-11 {
+        fill: #0097d7;
+        filter: url(#drop-shadow-20);
+      }
+
+      .cls-3 {
+        filter: url(#drop-shadow-13);
+      }
+
+      .cls-4 {
+        filter: url(#drop-shadow-15);
+      }
+
+      .cls-5 {
+        filter: url(#drop-shadow-17);
+      }
+
+      .cls-6 {
+        filter: url(#drop-shadow-12);
+      }
+
+      .cls-7 {
+        filter: url(#drop-shadow-16);
+      }
+
+      .cls-10 {
+        filter: url(#drop-shadow-18);
+      }
+    </style>
+    <filter id="drop-shadow-12" x="84.14" y="26.19" width="74.4" height="80.16" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-13" x="140.3" y="26.91" width="43.44" height="79.44" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-2" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-2" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-14" x="165.02" y="26.19" width="77.28" height="80.16" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-3" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-3" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-15" x="216.62" y="13.23" width="64.32" height="93.36" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-4" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-4" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-16" x="254.78" y="12.99" width="65.52" height="93.36" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-5" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-5" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-17" x="293.42" y="36.51" width="82.32" height="92.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-6" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-6" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-18" x="138.38" y="4.83" width="47.28" height="47.04" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-7" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-7" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-19" x="97.1" y="40.83" width="48.96" height="44.4" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-8" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-8" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-20" x="80.78" y="50.43" width="44.88" height="48" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-9" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-9" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="drop-shadow-21" x="11.9" y="13.23" width="93.36" height="93.12" filterUnits="userSpaceOnUse">
+      <feOffset dx="2.83" dy="2.83"/>
+      <feGaussianBlur result="blur-10" stdDeviation="5"/>
+      <feFlood flood-color="#1d1d1b" flood-opacity=".2"/>
+      <feComposite in2="blur-10" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <path class="cls-6" d="M142.19,80.99,126.9,57.2c-.91-2.89-3.23-5.57-4.43-6.26-1.71-.98-3.96-1.86-6.52-1.86-5.07,0-9.13-.03-14.4,2.89l-.11-10.98c5.99-2.26,8.64-2.62,14.57-2.62,3.64,0,8.98.83,12.04,2.07,2.8,1.14,6.3,3.95,8.02,6.02,1.71,2.07,4.54,8.5,4.54,12.61v29.02l-6.05.02h-7.59s0-2.3-.02-5.03l-.88.09c-1.83,2.11-3.66,3.38-5.15,3.93-1.6.58-2.91.9-4.25,1.16-1.54.29-3.31.22-5.01.22-4.38,0-8.64-1.89-11.07-3.74,0,0-3.13-2.91-4.24-4.34l8.43-7.66c.93,2.3,2.01,3.32,3.54,4.19,1.44.82,4.73,1.71,6.46,1.71,1.55,0,3.43-.07,5.08-.72,2.24-.89,7-4.05,7.85-7.45.14-.57.39-2.1.39-2.1.34-7.55-1.2-11.18-1.2-11.18Z"/>
+  <rect class="cls-3" x="152.55" y="39.23" width="13.23" height="49.08"/>
+  <path class="cls-2" d="M177.32,88.31v-49.08h14.11v8.13c2.54-3.78,4.95-5.55,8.03-7.12,3.08-1.56,5.73-1.69,8.9-1.69,4.13,0,7.88,1.28,10.85,3.77,2.97,2.49,5.16,5.94,5.16,11.3v34.69h-14.11v-31.42c0-2.68-.26-3.5-.79-4.45-.52-.95-1.24-1.68-2.15-2.17-.91-.49-1.92-.74-3.03-.74-1.94,0-4.86.45-6.96,1.65-2.1,1.21-3.46,2.73-5.91,6.24v30.89h-14.11Z"/>
+  <path class="cls-4" d="M263,88.05c-3.37.92-6.62.61-8.56.61-4.61,0-8.19-.61-10.73-1.83-2.54-1.22-3.85-2.1-5.13-4.21-1.27-2.1-1.91-5.19-1.91-5.28v-25.84h-7.87v-12.27h7.87v-13.79h14.12v13.79h11.21v12.27h-11.21v16.06c0,3.54.28,6.29,1.7,7.43s3.47,1.4,6.04,1.4c1.21,0,2.78,0,4.47-.35v12Z"/>
+  <path class="cls-7" d="M274.62,88.31v-28.86h-7.44v-10.69h7.75v-2.85c0-5.52.14-10.9,2.44-13.83,2.71-3.47,5.53-6.75,11.31-6.75,3.9,0,8.55-.2,12.98.1l-.03,10.36c-4.16-.07-5.46-.06-8.44-.09-.94,0-2,.76-2.45,1.22-.48.5-1.43,2-1.53,3.14-.11,1.2-.04,2.89-.04,5.46v3.24l13.1.09v10.69l-13.1-.09v28.86h-14.54Z"/>
+  <path class="cls-5" d="M315.81,111.52l9.01-20.52-19.18-42.12,15.22-.03,11.44,26.29,11.11-26.08,14.43-.04-27.55,62.5h-14.47Z"/>
+  <circle class="cls-10" cx="159.16" cy="25.44" r="8.42"/>
+  <path class="cls-9" d="M128.11,67.21s-6.09-7.69-17.36-4.31c0,0-2.92.5-.42-2.4s5.79-6.48,9.58-7.12c.99-.17,2.8-.24,5.03-.01,0,0,3.62,4.01,3.18,13.84Z"/>
+  <path class="cls-11" d="M96.34,80.41l8.44-7.67s2.57-1.26,2.82-3.56c.26-2.3-1.22-5.07-4.11-6.04-2.65-.89-9.57-.53-10.21,6.03-.25,2.53-.26,4.91,3.06,11.23Z"/>
+  <g class="cls-8">
+    <path class="cls-1" d="M87.22,88.3h-15.44v-42.09l-11.15,27.31h-10.71l-11.15-27.31v42.09h-14.63V25.44h18.03l13.54,31.53,13.5-31.53h18.03v62.86Z"/>
+  </g>
+</svg>

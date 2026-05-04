@@ -1,0 +1,114 @@
+---
+---
+<section class="relative py-32 overflow-hidden bg-zinc-950 text-white" id="fedesoft">
+    <!-- Glowing background effects -->
+    <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[120px] mix-blend-screen animate-pulse"></div>
+        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-cyan-500/10 rounded-full blur-[100px] mix-blend-screen"></div>
+    </div>
+
+    <!-- Tech Grid Background -->
+    <div class="absolute inset-0 z-0 pointer-events-none bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:40px_40px] [mask-image:radial-gradient(ellipse_80%_80%_at_50%_50%,#000_20%,transparent_100%)]"></div>
+
+    <div class="container mx-auto px-6 lg:px-12 relative z-10">
+        <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+            
+            <!-- Left: Text Content -->
+            <div class="w-full lg:w-1/2 fedesoft-text opacity-0 translate-y-10">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-300 text-sm font-semibold tracking-widest uppercase mb-8 shadow-inner">
+                    <span class="relative flex h-3 w-3">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+                    </span>
+                    Certificación de Excelencia
+                </div>
+                
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black mb-8 leading-[1.1] tracking-tight text-white">
+                    Orgullosos afiliados a <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Fedesoft</span>
+                </h2>
+                
+                <p class="text-xl text-zinc-300 mb-8 leading-relaxed font-light">
+                    Hacer parte de la <strong class="text-white font-semibold">Federación Colombiana de la Industria de Software y TI</strong> es un sello de garantía. Certifica nuestro compromiso inquebrantable con la calidad, la ética profesional y la innovación tecnológica en el país.
+                </p>
+                <p class="text-lg text-zinc-400 mb-10 leading-relaxed">
+                    Al elegirnos, respaldas el desarrollo de la industria nacional y te aseguras de trabajar con una agencia que cumple con los más estrictos estándares corporativos exigidos por el gremio tecnológico líder en Colombia.
+                </p>
+
+                <a href="https://fedesoft.org/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white text-zinc-950 px-8 py-4 rounded-full font-bold hover:bg-blue-50 hover:scale-105 transition-all duration-300 shadow-[0_0_40px_rgba(255,255,255,0.1)] group">
+                    Conoce más sobre Fedesoft
+                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Right: Image / Seal with premium container -->
+            <div class="w-full lg:w-1/2 flex justify-center lg:justify-end fedesoft-image opacity-0 scale-95">
+                <div class="relative group perspective">
+                    <!-- Glowing border effect -->
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-400 rounded-[2.5rem] blur-xl opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                    
+                    <!-- Glass container -->
+                    <div class="relative bg-zinc-900 border border-zinc-700/50 p-6 md:p-8 rounded-[2.5rem] transform transition-all duration-500 hover:rotate-y-12 hover:-rotate-x-12 preserve-3d shadow-2xl overflow-hidden flex items-center justify-center">
+                        <div class="bg-white p-6 rounded-3xl shadow-inner transform translate-z-10">
+                            <!-- We use an img tag with the exact filename -->
+                            <img src="/Sello Afiliado Fedesoft.jpeg" alt="Sello Afiliado Fedesoft" class="w-56 md:w-72 h-auto object-contain" />
+                        </div>
+                        
+                        <!-- Floating reflection/highlight -->
+                        <div class="absolute inset-0 rounded-[2.5rem] bg-gradient-to-tr from-white/10 to-transparent pointer-events-none"></div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<style>
+    .perspective {
+        perspective: 1000px;
+    }
+    .preserve-3d {
+        transform-style: preserve-3d;
+    }
+    .translate-z-10 {
+        transform: translateZ(50px);
+    }
+    .rotate-y-12 {
+        transform: rotateY(12deg);
+    }
+    .-rotate-x-12 {
+        transform: rotateX(-12deg);
+    }
+</style>
+
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.to(".fedesoft-text", {
+        scrollTrigger: {
+            trigger: "#fedesoft",
+            start: "top 75%",
+        },
+        y: 0,
+        opacity: 1,
+        duration: 1,
+        ease: "power3.out"
+    });
+
+    gsap.to(".fedesoft-image", {
+        scrollTrigger: {
+            trigger: "#fedesoft",
+            start: "top 75%",
+        },
+        scale: 1,
+        opacity: 1,
+        duration: 1.2,
+        ease: "back.out(1.7)",
+        delay: 0.2
+    });
+</script>

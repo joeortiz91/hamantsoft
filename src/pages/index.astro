@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import ClientTrust from '../components/ClientTrust.astro';
+import ServicesGrid from '../components/ServicesGrid.astro';
+import ProcessGSAP from '../components/ProcessGSAP.astro';
+import TeamSection from '../components/TeamSection.astro';
+import ClientTestimonials from '../components/ClientTestimonials.astro';
+import FedesoftAffiliation from '../components/FedesoftAffiliation.astro';
+import ContactCTA from '../components/ContactCTA.astro';
+
+// Optional: you can fetch any data here if needed for SSR
+---
+
+<BaseLayout title="Hamantsoft | Desarrollo a la Medida" description="Hamantsoft es una agencia de software de alta tecnología basada en Cali, Colombia, especializada en desarrollo a la medida y transformación digital.">
+    <HeroSection />
+    <ClientTrust />
+    <ServicesGrid />
+    <ProcessGSAP />
+    <TeamSection />
+    <ClientTestimonials />
+    <FedesoftAffiliation />
+    <ContactCTA />
+</BaseLayout>

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-blue-50: #ebf5f7;
+  --color-blue-100: #cce7eb;
+  --color-blue-200: #9ad1da;
+  --color-blue-300: #62b3c2;
+  --color-blue-400: #4298a8;
+  --color-blue-500: #2a7e8e;
+  --color-blue-600: #1b6373;
+  --color-blue-700: #044D60;
+  --color-blue-800: #094152;
+  --color-blue-900: #0c3644;
+  --color-blue-950: #06232d;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa; /* zinc-50 */
+  color: #09090b; /* zinc-950 */
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.025em; /* tracking-tight */
+  font-weight: 700; /* font-bold */
+}
+
+/* GSAP utility class for initial hidden state to prevent flash of unstyled content */
+.gsap-reveal {
+  visibility: hidden;
+}

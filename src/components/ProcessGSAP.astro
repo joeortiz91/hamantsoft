@@ -1,0 +1,117 @@
+---
+---
+<section id="proceso" class="bg-zinc-950 text-white py-32 overflow-hidden relative">
+    <div class="container mx-auto px-6 lg:px-12 relative z-10">
+        <div class="mb-24">
+            <h2 class="text-5xl md:text-7xl font-black tracking-tighter mb-6 process-title text-white">El Algoritmo del Éxito</h2>
+            <p class="text-2xl text-zinc-400 font-medium max-w-3xl process-title leading-relaxed">
+                Un flujo de trabajo iterativo, transparente y orientado a resultados, diseñado para escalar tu proyecto.
+            </p>
+        </div>
+
+        <div class="relative ml-4 md:ml-12 border-l-2 border-zinc-800 pb-12 process-track mt-12">
+            <!-- Scroll Progress Line -->
+            <div id="progress-line" class="absolute top-0 left-[-2px] w-[2px] bg-blue-600 h-0"></div>
+
+            <!-- Steps -->
+            <div class="process-step relative pl-12 md:pl-20 mb-20 group">
+                <div class="absolute w-8 h-8 bg-zinc-950 border-4 border-zinc-800 rounded-full left-[-16px] top-2 transition-colors duration-300 step-dot"></div>
+                <h3 class="text-4xl font-bold mb-4 text-white">1. Descubrimiento</h3>
+                <p class="text-xl text-zinc-400 leading-relaxed max-w-2xl">
+                    Inmersión total en tu modelo de negocio. Definimos requerimientos técnicos, arquitectura y KPIs para asegurar el ROI desde el día cero.
+                </p>
+            </div>
+
+            <div class="process-step relative pl-12 md:pl-20 mb-20 group">
+                <div class="absolute w-8 h-8 bg-zinc-950 border-4 border-zinc-800 rounded-full left-[-16px] top-2 transition-colors duration-300 step-dot"></div>
+                <h3 class="text-4xl font-bold mb-4 text-white">2. Diseño & UX</h3>
+                <p class="text-xl text-zinc-400 leading-relaxed max-w-2xl">
+                    Creación de prototipos y sistemas de diseño enfocados en conversión y accesibilidad. Interfaz premium para una experiencia de usuario impecable.
+                </p>
+            </div>
+
+            <div class="process-step relative pl-12 md:pl-20 mb-20 group">
+                <div class="absolute w-8 h-8 bg-zinc-950 border-4 border-zinc-800 rounded-full left-[-16px] top-2 transition-colors duration-300 step-dot"></div>
+                <h3 class="text-4xl font-bold mb-4 text-white">3. Desarrollo Ágil</h3>
+                <p class="text-xl text-zinc-400 leading-relaxed max-w-2xl">
+                    Código excepcional y limpio iterado por sprints. Integración continua, testing automatizado y transparencia absoluta en tu producto.
+                </p>
+            </div>
+
+            <div class="process-step relative pl-12 md:pl-20 group">
+                <div class="absolute w-8 h-8 bg-zinc-950 border-4 border-zinc-800 rounded-full left-[-16px] top-2 transition-colors duration-300 step-dot"></div>
+                <h3 class="text-4xl font-bold mb-4 text-white">4. Despliegue y Soporte</h3>
+                <p class="text-xl text-zinc-400 leading-relaxed max-w-2xl">
+                    Lanzamiento seguro, supervisión de rendimiento, infraestructura escalable y acompañamiento a largo plazo del código base y producto.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.fromTo(".process-title", 
+        { y: 50, opacity: 0 },
+        {
+            scrollTrigger: {
+                trigger: "#proceso",
+                start: "top 75%",
+            },
+            y: 0,
+            opacity: 1,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out"
+        }
+    );
+
+    const track = document.querySelector(".process-track");
+    const line = document.getElementById("progress-line");
+    const dots = gsap.utils.toArray(".step-dot");
+    
+    if (track && line) {
+        gsap.to(line, {
+            height: "100%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: track,
+                start: "top center",
+                end: "bottom center",
+                scrub: true,
+                onUpdate: (self) => {
+                     const progress = self.progress;
+                     dots.forEach((dot, i) => {
+                         const itemProgress = i / (dots.length - 1);
+                         if (progress >= itemProgress - 0.1) {
+                             dot.classList.add("border-blue-600");
+                             dot.classList.remove("border-zinc-800");
+                         } else {
+                             dot.classList.remove("border-blue-600");
+                             dot.classList.add("border-zinc-800");
+                         }
+                     });
+                }
+            }
+        });
+    }
+
+    gsap.fromTo(".process-step", 
+        { x: -50, opacity: 0 },
+        {
+            scrollTrigger: {
+                trigger: track,
+                start: "top 60%",
+            },
+            x: 0,
+            opacity: 1,
+            duration: 1,
+            stagger: 0.3,
+            ease: "power3.out"
+        }
+    );
+</script>

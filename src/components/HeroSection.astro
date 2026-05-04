@@ -1,0 +1,281 @@
+---
+
+---
+
+<section
+    class="relative min-h-[95vh] flex items-center justify-center pt-24 pb-16 overflow-hidden bg-white"
+>
+    <!-- Particle Canvas Background -->
+    <canvas id="hero-particles" class="absolute inset-0 z-0 pointer-events-none"
+    ></canvas>
+
+    <div
+        class="container mx-auto px-6 relative z-10 flex flex-col items-center text-center pointer-events-none"
+    >
+        <!-- Subtle Top Logo -->
+        <div
+            class="hero-text mb-6 flex items-center justify-center w-full pointer-events-auto"
+        >
+            <img
+                src="/img/Hamant-logo.png"
+                alt="Hamantsoft"
+                class="h-6 md:h-7 w-auto object-contain opacity-90"
+            />
+        </div>
+
+        <!-- Huge Centered Title -->
+        <h1
+            class="hero-text text-5xl md:text-7xl lg:text-[5.5rem] font-medium leading-[1.05] tracking-tight mb-8 text-zinc-900 max-w-6xl pointer-events-auto"
+        >
+            <span class="text-blue-700"
+                >Transformamos el futuro digital de tu empresa.</span
+            >
+        </h1>
+
+        <p
+            class="hero-text text-lg md:text-xl text-zinc-500 font-normal max-w-2xl mb-12 leading-relaxed tracking-tight pointer-events-auto hidden md:block"
+        >
+            Construimos software excepcional que transforma operaciones, escala
+            negocios y asegura ventajas competitivas.
+        </p>
+
+        <!-- Buttons centered exactly like Antigravity image -->
+        <div
+            class="hero-text flex flex-col sm:flex-row gap-4 pointer-events-auto items-center justify-center"
+        >
+            <a
+                href="#contacto"
+                class="inline-flex justify-center items-center bg-blue-700 text-white px-8 py-3 rounded-full text-[15px] font-semibold hover:bg-blue-800 transition-all duration-300 shadow-lg shadow-blue-700/20 hover:-translate-y-0.5 hover:shadow-blue-700/40"
+            >
+                <svg
+                    class="w-4 h-4 mr-2"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    ><path
+                        d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+                    ></path></svg
+                >
+                Inicia tu Proyecto
+            </a>
+            <a
+                href="#servicios"
+                class="inline-flex justify-center items-center bg-zinc-50/80 backdrop-blur-sm text-blue-800 border border-blue-200 px-8 py-3 rounded-full text-[15px] font-semibold hover:bg-blue-50 hover:border-blue-300 transition-all duration-300 shadow-lg shadow-blue-200/10 hover:-translate-y-0.5 hover:shadow-blue-200/30"
+            >
+                Descubre los Casos de uso
+            </a>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="hero-text mt-14 flex items-center gap-8 pointer-events-auto">
+            <a href="https://www.linkedin.com/company/104740489/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-center w-16 h-16 rounded-full bg-white shadow-md shadow-blue-900/5 border border-zinc-100 hover:border-blue-200 hover:-translate-y-1 transition-all duration-300 relative">
+                <div class="absolute inset-0 rounded-full bg-blue-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 scale-110 group-hover:scale-100"></div>
+                <svg class="w-8 h-8 text-zinc-400 group-hover:text-blue-700 relative z-10 transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+            </a>
+            <a href="https://www.instagram.com/hamantsoft/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-center w-16 h-16 rounded-full bg-white shadow-md shadow-blue-900/5 border border-zinc-100 hover:border-pink-200 hover:-translate-y-1 transition-all duration-300 relative">
+                <div class="absolute inset-0 rounded-full bg-pink-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 scale-110 group-hover:scale-100"></div>
+                <svg class="w-8 h-8 text-zinc-400 group-hover:text-pink-600 relative z-10 transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<script>
+    import { gsap } from "gsap";
+
+    // Animate hero texts on load
+    gsap.fromTo(
+        ".hero-text",
+        { y: 30, opacity: 0, scale: 0.98 },
+        {
+            y: 0,
+            opacity: 1,
+            scale: 1,
+            duration: 1.2,
+            stagger: 0.1,
+            ease: "power3.out",
+            delay: 0.1,
+        },
+    );
+
+    // Antigravity Particle System Logic
+    class ParticleSystem {
+        canvas: HTMLCanvasElement;
+        ctx: CanvasRenderingContext2D;
+        particles: any[];
+        colors: string[];
+        width: number = 0;
+        height: number = 0;
+        mouse: { x: number; y: number };
+
+        constructor() {
+            this.canvas = document.getElementById(
+                "hero-particles",
+            ) as HTMLCanvasElement;
+            if (!this.canvas) return;
+            this.ctx = this.canvas.getContext("2d")!;
+            this.particles = [];
+
+            // Strictly Corporate Blues (using shades from new tailwind theme) + some bright highlights
+            this.colors = [
+                "#044D60",
+                "#1b6373",
+                "#2a7e8e",
+                "#4298a8",
+                "#62b3c2",
+                "#9ad1da",
+            ];
+            this.mouse = { x: -1000, y: -1000 };
+
+            this.resize();
+            window.addEventListener("resize", () => this.resize());
+
+            // Track mouse to generate hover effect
+            window.addEventListener("mousemove", (e) => {
+                const rect = this.canvas.getBoundingClientRect();
+                this.mouse.x = e.clientX - rect.left;
+                this.mouse.y = e.clientY - rect.top;
+            });
+
+            window.addEventListener("mouseleave", () => {
+                this.mouse.x = -1000;
+                this.mouse.y = -1000;
+            });
+
+            this.animate();
+        }
+
+        initParticles() {
+            this.particles = [];
+            const isMobile = this.width < 768;
+            const densityMultiplier = isMobile ? 3500 : 7000; // slightly more dense
+            const numberOfParticles = Math.floor(
+                (this.width * this.height) / densityMultiplier,
+            );
+
+            const centerX = this.width / 2;
+            const centerY = this.height / 2;
+
+            // Form a ring/globe shape across the screen
+            const maxRadius = Math.max(this.width, this.height) * 0.6;
+
+            for (let i = 0; i < numberOfParticles; i++) {
+                // Determine position using a slightly clustered circle logic
+                const r = maxRadius * Math.pow(Math.random(), 0.7); // push mostly outwards
+                const theta = Math.random() * 2 * Math.PI;
+                const x = centerX + r * Math.cos(theta);
+                const y = centerY + r * Math.sin(theta);
+
+                // Some are dots, some are slight elongated ovals like Antigravity image
+                const isElongated = Math.random() > 0.6;
+
+                this.particles.push({
+                    x: x,
+                    y: y,
+                    originX: x,
+                    originY: y,
+                    baseSize: Math.random() * 2.0 + 1.2, // TWEAKED: Larger Base Size
+                    color: this.colors[
+                        Math.floor(Math.random() * this.colors.length)
+                    ],
+                    angle: Math.random() * Math.PI * 2,
+                    speed: Math.random() * 0.012 + 0.003,
+                    radius: Math.random() * 50 + 10,
+                    isElongated: isElongated,
+                    elongationAngle: Math.random() * Math.PI,
+                });
+            }
+        }
+
+        resize() {
+            this.width = window.innerWidth;
+            this.height =
+                this.canvas.parentElement?.clientHeight || window.innerHeight;
+            this.canvas.width = this.width;
+            this.canvas.height = this.height;
+            this.initParticles();
+        }
+
+        animate() {
+            this.ctx.clearRect(0, 0, this.width, this.height);
+
+            for (let i = 0; i < this.particles.length; i++) {
+                let p = this.particles[i];
+
+                // Natural slow drift orbiting their origin
+                p.angle += p.speed;
+                p.x = p.originX + Math.cos(p.angle) * p.radius;
+                p.y = p.originY + Math.sin(p.angle) * p.radius;
+
+                // Mouse proximity
+                let dx = this.mouse.x - p.x;
+                let dy = this.mouse.y - p.y;
+                let distance = Math.sqrt(dx * dx + dy * dy);
+
+                let currentSize = p.baseSize;
+                let opacity = 0.7; // TWEAKED: Brighter, Always visible
+
+                // Grow and get brighter when mouse is near
+                if (distance < 250) {
+                    let force = (250 - distance) / 250; // 0 to 1
+                    currentSize = p.baseSize + force * 5; // TWEAKED: Grow much more (+5px)
+                    opacity = 0.7 + force * 0.3; // Increase opacity up to 1
+
+                    // Very subtle repel
+                    p.x -= (dx / distance) * force * 5;
+                    p.y -= (dy / distance) * force * 5;
+                }
+
+                // Draw Particle
+                this.ctx.save();
+                this.ctx.translate(p.x, p.y);
+                if (p.isElongated) {
+                    this.ctx.rotate(p.elongationAngle);
+                    this.ctx.beginPath();
+                    // draw pill shape
+                    this.ctx.ellipse(
+                        0,
+                        0,
+                        currentSize * 1.5,
+                        currentSize * 0.5,
+                        0,
+                        0,
+                        Math.PI * 2,
+                    );
+                } else {
+                    this.ctx.beginPath();
+                    this.ctx.arc(0, 0, currentSize, 0, Math.PI * 2);
+                }
+
+                this.ctx.fillStyle = p.color;
+                this.ctx.globalAlpha = opacity;
+                this.ctx.fill();
+                this.ctx.restore();
+            }
+
+            requestAnimationFrame(() => this.animate());
+        }
+    }
+
+    function initParticleSystem() {
+        if (typeof window !== "undefined") {
+            const canvas = document.getElementById("hero-particles");
+            if (canvas && !canvas.hasAttribute("data-initialized")) {
+                canvas.setAttribute("data-initialized", "true");
+                new ParticleSystem();
+            }
+        }
+    }
+
+    // Initialize on page load or when Astro swaps the page
+    document.addEventListener("astro:page-load", initParticleSystem);
+    document.addEventListener("DOMContentLoaded", initParticleSystem);
+    
+    // Fallback if the script runs late
+    if (document.readyState === "complete" || document.readyState === "interactive") {
+        setTimeout(initParticleSystem, 10);
+    }
+</script>

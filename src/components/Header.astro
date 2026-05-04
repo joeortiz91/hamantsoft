@@ -1,0 +1,43 @@
+---
+---
+<header id="main-header" class="fixed top-0 left-0 w-full z-50 py-6 transition-all duration-300">
+    <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center">
+        <a href="/" class="z-10 relative flex items-center h-8 md:h-10 w-auto group">
+            <img src="/img/Hamant-logo.png" alt="Hamantsoft" class="h-full w-auto object-contain group-hover:scale-[1.02] transition-transform duration-300" />
+        </a>
+        <nav class="hidden md:flex space-x-10">
+            <a href="/#servicios" class="text-sm font-semibold text-zinc-900 hover:text-blue-700 transition-colors tracking-wide">Servicios</a>
+            <a href="/#proceso" class="text-sm font-semibold text-zinc-900 hover:text-blue-700 transition-colors tracking-wide">Proceso</a>
+            <a href="/#team" class="text-sm font-semibold text-zinc-900 hover:text-blue-700 transition-colors tracking-wide">Talento</a>
+            <a href="/#clientes" class="text-sm font-semibold text-zinc-900 hover:text-blue-700 transition-colors tracking-wide">Clientes</a>
+            <a href="/#contacto" class="text-sm font-semibold text-zinc-900 hover:text-blue-700 transition-colors tracking-wide">Contacto</a>
+        </nav>
+        <div class="hidden md:block">
+            <a href="https://maintfy.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-white border border-zinc-200 px-6 py-2.5 rounded-full hover:bg-zinc-50 hover:border-blue-200 transition-all hover:scale-105 shadow-sm">
+                <img src="/Maintfy_Logo_1.svg" alt="Maintfy" class="w-24 h-6 object-contain" />
+            </a>
+        </div>
+    </div>
+</header>
+
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    
+    gsap.registerPlugin(ScrollTrigger);
+
+    const header = document.getElementById("main-header");
+    if (header) {
+        ScrollTrigger.create({
+            start: "top -80",
+            onEnter: () => {
+                header.classList.add("bg-white/90", "backdrop-blur-md", "shadow-sm", "py-4");
+                header.classList.remove("py-6");
+            },
+            onLeaveBack: () => {
+                header.classList.remove("bg-white/90", "backdrop-blur-md", "shadow-sm", "py-4");
+                header.classList.add("py-6");
+            }
+        });
+    }
+</script>

@@ -1,0 +1,41 @@
+---
+import CodeFormModal from './CodeFormModal.astro';
+---
+<section id="contacto" class="py-32 bg-blue-700 text-white text-center relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+    <div class="container mx-auto px-6 relative z-10">
+        <h2 class="text-5xl md:text-7xl font-black tracking-tighter mb-8 max-w-4xl mx-auto cta-element text-white">
+            ¿Listo para crear software que transforma?
+        </h2>
+        <p class="text-xl md:text-2xl text-blue-100 font-medium max-w-2xl mx-auto mb-12 cta-element">
+            Agenda una consulta técnica gratuita y descubramos cómo podemos acelerar el crecimiento de tu empresa con tecnología de primer nivel.
+        </p>
+        <button onclick="window.openCodeModal()" class="cta-element inline-flex justify-center items-center bg-zinc-950 text-white px-10 py-5 rounded-full text-xl font-bold hover:bg-zinc-800 transition-all hover:scale-[1.02] shadow-2xl shadow-zinc-950/30 cursor-pointer">
+            Hablemos de tu Proyecto
+        </button>
+    </div>
+    
+    <CodeFormModal />
+</section>
+
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.fromTo(".cta-element", 
+        { y: 50, opacity: 0 },
+        {
+            scrollTrigger: {
+                trigger: "#contacto",
+                start: "top 80%",
+            },
+            y: 0,
+            opacity: 1,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out"
+        }
+    );
+</script>
